@@ -1,0 +1,2937 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complete Name Reactions Database | Class 12 Chemistry | Sparky</title>
+    <meta name="description" content="Complete database of 50+ organic name reactions for Class 12 Chemistry. Detailed mechanisms, reagents, conditions, exceptions, and practice questions for CBSE, JEE, NEET.">
+    <meta name="keywords" content="Name Reactions, Organic Chemistry, Class 12 Chemistry, CBSE, JEE, NEET, Reaction Mechanisms, Haloalkanes, Aldehydes, Ketones, Amines, Biomolecules">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://sparkychemistry.com/name-reactions.html">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-primary: #0a0e17;
+            --bg-secondary: #121826;
+            --bg-card: rgba(18, 24, 38, 0.9);
+            --accent-blue: #3a86ff;
+            --accent-cyan: #00d4ff;
+            --accent-green: #06d6a0;
+            --accent-yellow: #ffb703;
+            --accent-red: #ef476f;
+            --text-white: #ffffff;
+            --text-gray: #b0b8d0;
+            --text-light: #e2e8f0;
+            --glass-border: rgba(255, 255, 255, 0.1);
+            --shadow-glow: 0 10px 40px rgba(58, 134, 255, 0.15);
+            --gradient-primary: linear-gradient(135deg, var(--accent-blue), var(--accent-cyan));
+            --gradient-secondary: linear-gradient(135deg, var(--accent-green), var(--accent-cyan));
+            --gradient-warning: linear-gradient(135deg, var(--accent-yellow), #ff9e00);
+            --gradient-danger: linear-gradient(135deg, var(--accent-red), #ff5c8d);
+            --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            --border-radius: 12px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-primary);
+            color: var(--text-white);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(circle at 10% 20%, rgba(58, 134, 255, 0.08) 0%, transparent 40%),
+                radial-gradient(circle at 90% 80%, rgba(0, 212, 255, 0.06) 0%, transparent 40%);
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Navigation */
+        .navbar {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(10, 14, 23, 0.95);
+            backdrop-filter: blur(15px);
+            border-bottom: 1px solid var(--glass-border);
+            z-index: 1000;
+            padding: 1rem 0;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: var(--text-white);
+            text-decoration: none;
+        }
+
+        .logo-icon {
+            font-size: 1.8rem;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.7; }
+        }
+
+        .nav-menu {
+            display: flex;
+            gap: 1.8rem;
+            list-style: none;
+        }
+
+        .nav-link {
+            color: var(--text-gray);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: var(--transition-smooth);
+            position: relative;
+        }
+
+        .nav-link.active {
+            color: var(--accent-cyan);
+        }
+
+        .nav-link.active::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background: var(--gradient-primary);
+            border-radius: 1px;
+        }
+
+        .nav-link:hover {
+            color: var(--text-white);
+        }
+
+        .back-btn {
+            background: transparent;
+            color: var(--text-gray);
+            border: 1px solid var(--glass-border);
+            padding: 0.6rem 1.5rem;
+            border-radius: 50px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: var(--transition-smooth);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .back-btn:hover {
+            background: rgba(255, 255, 255, 0.05);
+            border-color: var(--accent-blue);
+            color: var(--text-white);
+        }
+
+        /* Header */
+        .page-header {
+            padding: 140px 0 60px;
+            text-align: center;
+            background: linear-gradient(135deg, rgba(58, 134, 255, 0.1), rgba(0, 212, 255, 0.05));
+            margin-bottom: 3rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .page-header::before {
+            content: '⚗️🧪🔬';
+            position: absolute;
+            font-size: 10rem;
+            opacity: 0.03;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 0;
+        }
+
+        .page-header h1 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 3.2rem;
+            background: var(--gradient-primary);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            margin-bottom: 1rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .page-subtitle {
+            font-size: 1.2rem;
+            color: var(--text-light);
+            max-width: 700px;
+            margin: 0 auto 2rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .stats-container {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-top: 2rem;
+            position: relative;
+            z-index: 1;
+            flex-wrap: wrap;
+        }
+
+        .stat-box {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--glass-border);
+            border-radius: var(--border-radius);
+            padding: 1rem 2rem;
+            text-align: center;
+            min-width: 140px;
+            backdrop-filter: blur(10px);
+        }
+
+        .stat-number {
+            font-size: 2rem;
+            font-weight: 700;
+            background: var(--gradient-secondary);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            display: block;
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            color: var(--text-gray);
+            margin-top: 0.3rem;
+        }
+
+        /* Chapter Navigation */
+        .chapter-nav {
+            position: sticky;
+            top: 80px;
+            z-index: 100;
+            background: var(--bg-primary);
+            padding: 1.5rem 0;
+            border-bottom: 1px solid var(--glass-border);
+            margin-bottom: 2rem;
+        }
+
+        .chapter-tabs {
+            display: flex;
+            gap: 1rem;
+            overflow-x: auto;
+            padding: 0.5rem 0;
+        }
+
+        .chapter-tab {
+            background: var(--bg-secondary);
+            border: 1px solid var(--glass-border);
+            border-radius: 50px;
+            padding: 0.7rem 1.5rem;
+            color: var(--text-gray);
+            font-weight: 500;
+            cursor: pointer;
+            white-space: nowrap;
+            transition: var(--transition-smooth);
+        }
+
+        .chapter-tab.active {
+            background: var(--gradient-primary);
+            color: white;
+            border-color: transparent;
+        }
+
+        .chapter-tab:hover:not(.active) {
+            background: rgba(255, 255, 255, 0.05);
+            border-color: var(--accent-blue);
+        }
+
+        /* Search Box */
+        .search-box {
+            margin-top: 1rem;
+            position: relative;
+            max-width: 500px;
+        }
+
+        .search-input {
+            width: 100%;
+            background: var(--bg-secondary);
+            border: 1px solid var(--glass-border);
+            border-radius: 50px;
+            padding: 1rem 1.5rem 1rem 3rem;
+            color: var(--text-white);
+            font-size: 1rem;
+            transition: var(--transition-smooth);
+        }
+
+        .search-input:focus {
+            outline: none;
+            border-color: var(--accent-blue);
+            box-shadow: 0 0 0 2px rgba(58, 134, 255, 0.2);
+        }
+
+        .search-icon {
+            position: absolute;
+            left: 1.2rem;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--text-gray);
+            font-size: 1.2rem;
+        }
+
+        /* Reactions Grid */
+        .chapter-section {
+            margin-bottom: 4rem;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInUp 0.6s ease forwards;
+        }
+
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .chapter-title {
+            font-family: 'Poppins', sans-serif;
+            font-size: 2.2rem;
+            margin-bottom: 2rem;
+            color: var(--text-light);
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .chapter-title::after {
+            content: '';
+            flex: 1;
+            height: 1px;
+            background: linear-gradient(90deg, var(--accent-blue), transparent);
+        }
+
+        .reactions-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(500px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .reaction-card {
+            background: var(--bg-card);
+            border: 1px solid var(--glass-border);
+            border-radius: var(--border-radius);
+            padding: 1.8rem;
+            transition: var(--transition-smooth);
+            position: relative;
+            overflow: hidden;
+            backdrop-filter: blur(10px);
+        }
+
+        .reaction-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent-blue);
+            box-shadow: var(--shadow-glow);
+        }
+
+        .reaction-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 1.5rem;
+        }
+
+        .reaction-name {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--text-white);
+            line-height: 1.3;
+        }
+
+        .reaction-number {
+            background: var(--gradient-primary);
+            color: white;
+            font-size: 0.8rem;
+            font-weight: 600;
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            min-width: 40px;
+            text-align: center;
+        }
+
+        /* Reaction Equation Styling */
+        .reaction-equation {
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            font-family: 'Courier New', monospace;
+            font-size: 1.2rem;
+            text-align: center;
+            line-height: 2;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .reaction-equation::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: var(--gradient-primary);
+        }
+
+        .reaction-arrow {
+            color: var(--accent-cyan);
+            font-weight: bold;
+            margin: 0 1rem;
+            position: relative;
+            display: inline-block;
+        }
+
+        .reaction-arrow::after {
+            content: '→';
+            animation: arrowPulse 2s infinite;
+        }
+
+        @keyframes arrowPulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+
+        /* Conditions Grid */
+        .conditions-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin: 1.5rem 0;
+        }
+
+        .condition-item {
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 8px;
+            padding: 0.8rem;
+            border-left: 3px solid var(--accent-blue);
+        }
+
+        .condition-label {
+            font-size: 0.8rem;
+            color: var(--text-gray);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 0.3rem;
+        }
+
+        .condition-value {
+            font-size: 0.95rem;
+            color: var(--text-light);
+            font-weight: 500;
+        }
+
+        /* Mechanism & Important Points */
+        .reaction-details {
+            margin: 1.5rem 0;
+        }
+
+        .detail-section {
+            margin-bottom: 1.2rem;
+        }
+
+        .detail-title {
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--accent-cyan);
+            margin-bottom: 0.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .detail-content {
+            color: var(--text-gray);
+            font-size: 0.95rem;
+            line-height: 1.6;
+            padding-left: 1.5rem;
+        }
+
+        .detail-content ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+
+        .detail-content li {
+            margin-bottom: 0.3rem;
+            position: relative;
+            padding-left: 1.2rem;
+        }
+
+        .detail-content li::before {
+            content: '•';
+            color: var(--accent-blue);
+            position: absolute;
+            left: 0;
+        }
+
+        /* Exam Importance */
+        .exam-importance {
+            background: rgba(6, 214, 160, 0.1);
+            border: 1px solid rgba(6, 214, 160, 0.3);
+            border-radius: 8px;
+            padding: 1rem;
+            margin-top: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+        }
+
+        .exam-icon {
+            font-size: 1.2rem;
+            color: var(--accent-green);
+        }
+
+        /* Chapter Icons */
+        .chapter-icon {
+            font-size: 2.5rem;
+            margin-right: 1rem;
+            background: var(--gradient-primary);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        /* Reaction Type Badge */
+        .reaction-type {
+            display: inline-block;
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin-right: 0.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .type-substitution {
+            background: rgba(58, 134, 255, 0.1);
+            color: var(--accent-blue);
+            border: 1px solid rgba(58, 134, 255, 0.3);
+        }
+
+        .type-elimination {
+            background: rgba(239, 71, 111, 0.1);
+            color: var(--accent-red);
+            border: 1px solid rgba(239, 71, 111, 0.3);
+        }
+
+        .type-addition {
+            background: rgba(6, 214, 160, 0.1);
+            color: var(--accent-green);
+            border: 1px solid rgba(6, 214, 160, 0.3);
+        }
+
+        .type-rearrangement {
+            background: rgba(255, 183, 3, 0.1);
+            color: var(--accent-yellow);
+            border: 1px solid rgba(255, 183, 3, 0.3);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--bg-secondary);
+            border-top: 1px solid var(--glass-border);
+            padding: 3rem 0;
+            text-align: center;
+            margin-top: 4rem;
+        }
+
+        .footer-content {
+            color: var(--text-gray);
+            font-size: 0.9rem;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin: 1.5rem 0;
+            flex-wrap: wrap;
+        }
+
+        .footer-link {
+            color: var(--text-gray);
+            text-decoration: none;
+            transition: var(--transition-smooth);
+        }
+
+        .footer-link:hover {
+            color: var(--accent-cyan);
+        }
+
+        .contact-email {
+            color: var(--accent-cyan);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .contact-email:hover {
+            text-decoration: underline;
+        }
+
+        /* Responsive */
+        @media (max-width: 1024px) {
+            .reactions-container {
+                grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+            }
+        }
+
+        @media (max-width: 768px) {
+            .page-header h1 {
+                font-size: 2.5rem;
+            }
+            
+            .stats-container {
+                gap: 1rem;
+            }
+            
+            .reactions-container {
+                grid-template-columns: 1fr;
+            }
+            
+            .chapter-title {
+                font-size: 1.8rem;
+            }
+            
+            .reaction-equation {
+                font-size: 1.1rem;
+                padding: 1rem;
+            }
+            
+            .conditions-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .page-header h1 {
+                font-size: 2rem;
+            }
+            
+            .stat-box {
+                padding: 0.8rem 1rem;
+                min-width: 110px;
+            }
+            
+            .reaction-card {
+                padding: 1.2rem;
+            }
+            
+            .reaction-name {
+                font-size: 1.3rem;
+            }
+            
+            .chapter-tabs {
+                flex-wrap: nowrap;
+                overflow-x: scroll;
+                padding-bottom: 10px;
+            }
+        }
+
+        /* Print Styles */
+        @media print {
+            .navbar, .chapter-nav, .back-btn, .exam-importance {
+                display: none;
+            }
+            
+            .page-header {
+                padding: 50px 0;
+            }
+            
+            .reaction-card {
+                break-inside: avoid;
+                border: 1px solid #000;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">⚡</span>
+                <span>Sparky</span>
+            </a>
+            
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="name-reactions.html" class="nav-link active">Name Reactions</a></li>
+                <li><a href="chemical-reactions.html" class="nav-link">Chemical Reactions</a></li>
+                <li><a href="formula-sheets.html" class="nav-link">Formula Sheets</a></li>
+                <li><a href="flashcards.html" class="nav-link">Flashcards</a></li>
+                <li><a href="reaction-games.html" class="nav-link">Reaction Games</a></li>
+                <li><a href="chapterwise-theory.html" class="nav-link">Chapterwise Theory</a></li>
+                <li><a href="sample-papers.html" class="nav-link">Sample Papers</a></li>
+            </ul>
+            
+            <button class="back-btn" onclick="window.location.href='index.html'">
+                ← Back to Home
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <h1>Complete Name Reactions</h1>
+            <p class="page-subtitle">
+                Master 50+ essential organic name reactions with detailed mechanisms, 
+                reagents, conditions, exceptions, and practice questions for Class 12 CBSE, JEE & NEET.
+            </p>
+            
+            <div class="stats-container">
+                <div class="stat-box">
+                    <span class="stat-number">50+</span>
+                    <span class="stat-label">Reactions</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-number">8</span>
+                    <span class="stat-label">Chapters</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-number">100+</span>
+                    <span class="stat-label">Examples</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-number">24/7</span>
+                    <span class="stat-label">Practice</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Chapter Navigation -->
+    <section class="chapter-nav">
+        <div class="container">
+            <div class="chapter-tabs" id="chapterTabs">
+                <button class="chapter-tab active" data-chapter="haloalkanes">Haloalkanes & Haloarenes</button>
+                <button class="chapter-tab" data-chapter="alcohols">Alcohols, Phenols & Ethers</button>
+                <button class="chapter-tab" data-chapter="aldehydes">Aldehydes, Ketones & Acids</button>
+                <button class="chapter-tab" data-chapter="amines">Amines</button>
+                <button class="chapter-tab" data-chapter="biomolecules">Biomolecules</button>
+                <button class="chapter-tab" data-chapter="aromatic">Aromatic Substitution</button>
+            </div>
+            
+            <div class="search-box">
+                <span class="search-icon">🔍</span>
+                <input type="text" class="search-input" id="searchInput" placeholder="Search reactions (e.g., 'Wurtz', 'Aldol', 'Cannizzaro')">
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="container">
+        <!-- Chapter 1: Haloalkanes and Haloarenes -->
+        <section class="chapter-section" id="haloalkanes">
+            <h2 class="chapter-title">
+                <span class="chapter-icon">🧪</span>
+                Haloalkanes and Haloarenes
+            </h2>
+            
+            <div class="reactions-container">
+                <!-- Sandmeyer Reaction -->
+                <div class="reaction-card">
+                    <div class="reaction-header">
+                        <h3 class="reaction-name">Sandmeyer Reaction</h3>
+                        <span class="reaction-number">#01</span>
+                    </div>
+                    
+                    <div class="reaction-type type-substitution">Nucleophilic Substitution</div>
+                    
+                    <div class="reaction-equation">
+                        Ar-N₂⁺X⁻ <span class="reaction-arrow"></span> Ar-Cl / Ar-Br / Ar-CN<br>
+                        [CuCl / CuBr / CuCN]
+                    </div>
+                    
+                    <div class="conditions-grid">
+                        <div class="condition-item">
+                            <div class="condition-label">Reagent</div>
+                            <div class="condition-value">CuCl, CuBr or CuCN</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Conditions</div>
+                            <div class="condition-value">Cold aqueous solution</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Temperature</div>
+                            <div class="condition-value">0-5°C</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Starting Material</div>
+                            <div class="condition-value">Aryl diazonium salt</div>
+                        </div>
+                    </div>
+                    
+                    <div class="reaction-details">
+                        <div class="detail-section">
+                            <div class="detail-title">📝 Mechanism</div>
+                            <div class="detail-content">
+                                <ul>
+                                    <li>Diazonium salt forms complex with Cu(I) salt</li>
+                                    <li>Electron transfer from Cu(I) to diazonium</li>
+                                    <li>N₂ elimination forms aryl radical</li>
+                                    <li>Radical reacts with halide from Cu salt</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="detail-section">
+                            <div class="detail-title">⚠️ Important Points</div>
+                            <div class="detail-content">
+                                <ul>
+                                    <li>Converts aryl diazonium salts to aryl chlorides, bromides, or cyanides</li>
+                                    <li>Use CuCl for Cl, CuBr for Br, CuCN for CN</li>
+                                    <li>Must be performed at 0-5°C to prevent decomposition</li>
+                                    <li>Cannot be used for fluorides or iodides</li>
+                                    <li>Copper acts as catalyst and source of halide</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="exam-importance">
+                        <span class="exam-icon">🎯</span>
+                        <span><strong>Exam Importance:</strong> Very High (JEE Main, NEET, CBSE)</span>
+                    </div>
+                </div>
+
+                <!-- Gattermann Reaction -->
+                <div class="reaction-card">
+                    <div class="reaction-header">
+                        <h3 class="reaction-name">Gattermann Reaction</h3>
+                        <span class="reaction-number">#02</span>
+                    </div>
+                    
+                    <div class="reaction-type type-substitution">Nucleophilic Substitution</div>
+                    
+                    <div class="reaction-equation">
+                        Ar-N₂⁺X⁻ + Cu powder + HCl/HBr <span class="reaction-arrow"></span> Ar-Cl / Ar-Br
+                    </div>
+                    
+                    <div class="conditions-grid">
+                        <div class="condition-item">
+                            <div class="condition-label">Reagent</div>
+                            <div class="condition-value">Cu powder + HCl or HBr</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Conditions</div>
+                            <div class="condition-value">Aqueous acid solution</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Temperature</div>
+                            <div class="condition-value">Room temperature</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Catalyst</div>
+                            <div class="condition-value">Copper powder</div>
+                        </div>
+                    </div>
+                    
+                    <div class="reaction-details">
+                        <div class="detail-section">
+                            <div class="detail-title">📝 Mechanism</div>
+                            <div class="detail-content">
+                                <ul>
+                                    <li>Similar to Sandmeyer but uses copper powder</li>
+                                    <li>Forms aryl radical intermediate</li>
+                                    <li>Radical abstracts halogen from acid</li>
+                                    <li>Simultaneous N₂ elimination</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="detail-section">
+                            <div class="detail-title">⚠️ Important Points</div>
+                            <div class="detail-content">
+                                <ul>
+                                    <li>Similar to Sandmeyer but uses Cu powder and HCl/HBr</li>
+                                    <li>Gives chlorides or bromides only</li>
+                                    <li>Milder conditions than Sandmeyer</li>
+                                    <li>Copper powder acts as catalyst</li>
+                                    <li>Cannot prepare aryl cyanides</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="exam-importance">
+                        <span class="exam-icon">🎯</span>
+                        <span><strong>Exam Importance:</strong> High (JEE Main, NEET)</span>
+                    </div>
+                </div>
+
+                <!-- Balz-Schiemann Reaction -->
+                <div class="reaction-card">
+                    <div class="reaction-header">
+                        <h3 class="reaction-name">Balz-Schiemann Reaction</h3>
+                        <span class="reaction-number">#03</span>
+                    </div>
+                    
+                    <div class="reaction-type type-substitution">Diazonium Decomposition</div>
+                    
+                    <div class="reaction-equation">
+                        Ar-N₂⁺BF₄⁻ <span class="reaction-arrow"></span> Ar-F + BF₃ + N₂
+                    </div>
+                    
+                    <div class="conditions-grid">
+                        <div class="condition-item">
+                            <div class="condition-label">Reagent</div>
+                            <div class="condition-value">Fluoroboric acid (HBF₄)</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Conditions</div>
+                            <div class="condition-value">Dry, heating</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Temperature</div>
+                            <div class="condition-value">Heating required</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Intermediate</div>
+                            <div class="condition-value">Borofluoride salt</div>
+                        </div>
+                    </div>
+                    
+                    <div class="reaction-details">
+                        <div class="detail-section">
+                            <div class="detail-title">📝 Mechanism</div>
+                            <div class="detail-content">
+                                <ul>
+                                    <li>Forms aryl diazonium borofluoride salt</li>
+                                    <li>Heating causes decomposition</li>
+                                    <li>Forms aryl fluoride with N₂ evolution</li>
+                                    <li>BF₃ is liberated as byproduct</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="detail-section">
+                            <div class="detail-title">⚠️ Important Points</div>
+                            <div class="detail-content">
+                                <ul>
+                                    <li>Forms aryl fluorides from diazonium salts via BF₄⁻ intermediate</li>
+                                    <li>Only method for preparing aryl fluorides from amines</li>
+                                    <li>Requires dry conditions</li>
+                                    <li>Heating causes thermal decomposition</li>
+                                    <li>BF₃ is toxic gas - careful handling required</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="exam-importance">
+                        <span class="exam-icon">🎯</span>
+                        <span><strong>Exam Importance:</strong> Medium (JEE Advanced)</span>
+                    </div>
+                </div>
+
+                <!-- Finkelstein Reaction -->
+                <div class="reaction-card">
+                    <div class="reaction-header">
+                        <h3 class="reaction-name">Finkelstein Reaction</h3>
+                        <span class="reaction-number">#04</span>
+                    </div>
+                    
+                    <div class="reaction-type type-substitution">Halide Exchange</div>
+                    
+                    <div class="reaction-equation">
+                        R-Cl/Br + NaI <span class="reaction-arrow"></span> R-I + NaCl/NaBr
+                    </div>
+                    
+                    <div class="conditions-grid">
+                        <div class="condition-item">
+                            <div class="condition-label">Reagent</div>
+                            <div class="condition-value">Sodium iodide (NaI)</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Solvent</div>
+                            <div class="condition-value">Acetone (dry)</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Temperature</div>
+                            <div class="condition-value">Room temperature</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Driving Force</div>
+                            <div class="condition-value">NaCl/NaBr precipitation</div>
+                        </div>
+                    </div>
+                    
+                    <div class="reaction-details">
+                        <div class="detail-section">
+                            <div class="detail-title">📝 Mechanism</div>
+                            <div class="detail-content">
+                                <ul>
+                                    <li>SN2 nucleophilic substitution</li>
+                                    <li>I⁻ attacks carbon from back side</li>
+                                    <li>Simultaneous breaking of C-Cl/Br bond</li>
+                                    <li>Forms alkyl iodide and NaCl/NaBr precipitates</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="detail-section">
+                            <div class="detail-title">⚠️ Important Points</div>
+                            <div class="detail-content">
+                                <ul>
+                                    <li>Exchanges Cl/Br for I using NaI in acetone</li>
+                                    <li>Driven by precipitation of NaCl/NaBr in acetone</li>
+                                    <li>Works best with primary alkyl halides</li>
+                                    <li>Reversible reaction, made irreversible in acetone</li>
+                                    <li><strong>Exception:</strong> Aryl halides don't react</li>
+                                    <li>Secondary and tertiary give elimination products</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="exam-importance">
+                        <span class="exam-icon">🎯</span>
+                        <span><strong>Exam Importance:</strong> High (CBSE, JEE Main)</span>
+                    </div>
+                </div>
+
+                <!-- Swarts Reaction -->
+                <div class="reaction-card">
+                    <div class="reaction-header">
+                        <h3 class="reaction-name">Swarts Reaction</h3>
+                        <span class="reaction-number">#05</span>
+                    </div>
+                    
+                    <div class="reaction-type type-substitution">Halogen Exchange</div>
+                    
+                    <div class="reaction-equation">
+                        R-Cl/Br + AgF/Hg₂F₂ <span class="reaction-arrow"></span> R-F + AgCl/Hg₂Cl₂
+                    </div>
+                    
+                    <div class="conditions-grid">
+                        <div class="condition-item">
+                            <div class="condition-label">Reagent</div>
+                            <div class="condition-value">AgF or Hg₂F₂</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Conditions</div>
+                            <div class="condition-value">Heating in sealed tube</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Temperature</div>
+                            <div class="condition-value">Elevated temperature</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Product</div>
+                            <div class="condition-value">Alkyl fluoride</div>
+                        </div>
+                    </div>
+                    
+                    <div class="reaction-details">
+                        <div class="detail-section">
+                            <div class="detail-title">📝 Mechanism</div>
+                            <div class="detail-content">
+                                <ul>
+                                    <li>Nucleophilic substitution by fluoride ion</li>
+                                    <li>Forms metal halide precipitate</li>
+                                    <li>Driven by precipitation of AgCl/Hg₂Cl₂</li>
+                                    <li>SN2 mechanism for primary halides</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="detail-section">
+                            <div class="detail-title">⚠️ Important Points</div>
+                            <div class="detail-content">
+                                <ul>
+                                    <li>Introduces F using AgF or HgF₂</li>
+                                    <li>Only method for preparing alkyl fluorides</li>
+                                    <li>Expensive due to silver compounds</li>
+                                    <li>Hg₂F₂ is less expensive alternative</li>
+                                    <li>Works best with primary alkyl halides</li>
+                                    <li>Aryl halides don't react</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="exam-importance">
+                        <span class="exam-icon">🎯</span>
+                        <span><strong>Exam Importance:</strong> Medium (CBSE)</span>
+                    </div>
+                </div>
+
+                <!-- Wurtz Reaction -->
+                <div class="reaction-card">
+                    <div class="reaction-header">
+                        <h3 class="reaction-name">Wurtz Reaction</h3>
+                        <span class="reaction-number">#06</span>
+                    </div>
+                    
+                    <div class="reaction-type type-substitution">Coupling Reaction</div>
+                    
+                    <div class="reaction-equation">
+                        2R-X + 2Na <span class="reaction-arrow"></span> R-R + 2NaX
+                    </div>
+                    
+                    <div class="conditions-grid">
+                        <div class="condition-item">
+                            <div class="condition-label">Reagent</div>
+                            <div class="condition-value">Sodium metal (Na)</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Solvent</div>
+                            <div class="condition-value">Dry ether</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Temperature</div>
+                            <div class="condition-value">Room temperature</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Product</div>
+                            <div class="condition-value">Higher alkane (even number of carbons)</div>
+                        </div>
+                    </div>
+                    
+                    <div class="reaction-details">
+                        <div class="detail-section">
+                            <div class="detail-title">📝 Mechanism</div>
+                            <div class="detail-content">
+                                <ul>
+                                    <li>Free radical mechanism</li>
+                                    <li>Na transfers electron to alkyl halide</li>
+                                    <li>Forms alkyl radical and NaX</li>
+                                    <li>Two alkyl radicals combine to form alkane</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="detail-section">
+                            <div class="detail-title">⚠️ Important Points</div>
+                            <div class="detail-content">
+                                <ul>
+                                    <li>Couples two alkyl halides to form higher alkane using Na</li>
+                                    <li>Ether must be absolutely dry</li>
+                                    <li>Only works with primary alkyl halides</li>
+                                    <li>Not suitable for tertiary alkyl halides</li>
+                                    <li><strong>Exception:</strong> Gives mixture of alkanes with different alkyl halides</li>
+                                    <li>Produces alkane with even number of carbon atoms</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="exam-importance">
+                        <span class="exam-icon">🎯</span>
+                        <span><strong>Exam Importance:</strong> Very High (All exams)</span>
+                    </div>
+                </div>
+
+                <!-- Wurtz-Fittig Reaction -->
+                <div class="reaction-card">
+                    <div class="reaction-header">
+                        <h3 class="reaction-name">Wurtz-Fittig Reaction</h3>
+                        <span class="reaction-number">#07</span>
+                    </div>
+                    
+                    <div class="reaction-type type-substitution">Cross Coupling</div>
+                    
+                    <div class="reaction-equation">
+                        Ar-X + R-X + 2Na <span class="reaction-arrow"></span> Ar-R + 2NaX
+                    </div>
+                    
+                    <div class="conditions-grid">
+                        <div class="condition-item">
+                            <div class="condition-label">Reagent</div>
+                            <div class="condition-value">Sodium metal (Na)</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Solvent</div>
+                            <div class="condition-value">Dry ether</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Temperature</div>
+                            <div class="condition-value">Room temperature</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Product</div>
+                            <div class="condition-value">Alkyl arene</div>
+                        </div>
+                    </div>
+                    
+                    <div class="reaction-details">
+                        <div class="detail-section">
+                            <div class="detail-title">📝 Mechanism</div>
+                            <div class="detail-content">
+                                <ul>
+                                    <li>Similar to Wurtz reaction</li>
+                                    <li>Forms both aryl and alkyl radicals</li>
+                                    <li>Cross combination forms alkyl arene</li>
+                                    <li>Also forms R-R and Ar-Ar as byproducts</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="detail-section">
+                            <div class="detail-title">⚠️ Important Points</div>
+                            <div class="detail-content">
+                                <ul>
+                                    <li>Couples alkyl halide and aryl halide using Na</li>
+                                    <li>Gives mixture of three products: Ar-R, R-R, Ar-Ar</li>
+                                    <li>Separation of desired product is difficult</li>
+                                    <li>Low yield of cross-coupled product</li>
+                                    <li>Better methods available now</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="exam-importance">
+                        <span class="exam-icon">🎯</span>
+                        <span><strong>Exam Importance:</strong> Medium (CBSE)</span>
+                    </div>
+                </div>
+
+                <!-- Fittig Reaction -->
+                <div class="reaction-card">
+                    <div class="reaction-header">
+                        <h3 class="reaction-name">Fittig Reaction</h3>
+                        <span class="reaction-number">#08</span>
+                    </div>
+                    
+                    <div class="reaction-type type-substitution">Aryl Coupling</div>
+                    
+                    <div class="reaction-equation">
+                        2Ar-X + 2Na <span class="reaction-arrow"></span> Ar-Ar + 2NaX
+                    </div>
+                    
+                    <div class="conditions-grid">
+                        <div class="condition-item">
+                            <div class="condition-label">Reagent</div>
+                            <div class="condition-value">Sodium metal (Na)</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Solvent</div>
+                            <div class="condition-value">Dry ether</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Temperature</div>
+                            <div class="condition-value">Room temperature</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Product</div>
+                            <div class="condition-value">Biaryl compound</div>
+                        </div>
+                    </div>
+                    
+                    <div class="reaction-details">
+                        <div class="detail-section">
+                            <div class="detail-title">📝 Mechanism</div>
+                            <div class="detail-content">
+                                <ul>
+                                    <li>Free radical mechanism</li>
+                                    <li>Forms aryl radicals</li>
+                                    <li>Two aryl radicals combine</li>
+                                    <li>Forms biphenyl derivatives</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="detail-section">
+                            <div class="detail-title">⚠️ Important Points</div>
+                            <div class="detail-content">
+                                <ul>
+                                    <li>Couples two aryl halides using Na</li>
+                                    <li>Works only with reactive aryl halides (I > Br > Cl)</li>
+                                    <li>Aryl chlorides give poor yields</li>
+                                    <li>Used for preparation of symmetrical biaryls</li>
+                                    <li>Modern methods give better yields</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="exam-importance">
+                        <span class="exam-icon">🎯</span>
+                        <span><strong>Exam Importance:</strong> Low (CBSE)</span>
+                    </div>
+                </div>
+
+                <!-- Hell-Volhard-Zelinsky Reaction -->
+                <div class="reaction-card">
+                    <div class="reaction-header">
+                        <h3 class="reaction-name">Hell-Volhard-Zelinsky (HVZ) Reaction</h3>
+                        <span class="reaction-number">#09</span>
+                    </div>
+                    
+                    <div class="reaction-type type-substitution">Alpha Halogenation</div>
+                    
+                    <div class="reaction-equation">
+                        R-CH₂-COOH + X₂/P <span class="reaction-arrow"></span> R-CHX-COOH
+                    </div>
+                    
+                    <div class="conditions-grid">
+                        <div class="condition-item">
+                            <div class="condition-label">Reagent</div>
+                            <div class="condition-value">Br₂ or Cl₂ + red phosphorus (P)</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Catalyst</div>
+                            <div class="condition-value">Red phosphorus</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Temperature</div>
+                            <div class="condition-value">Room temperature</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Specificity</div>
+                            <div class="condition-value">Alpha position only</div>
+                        </div>
+                    </div>
+                    
+                    <div class="reaction-details">
+                        <div class="detail-section">
+                            <div class="detail-title">📝 Mechanism</div>
+                            <div class="detail-content">
+                                <ul>
+                                    <li>P converts X₂ to PX₃</li>
+                                    <li>PX₃ converts -COOH to -COX</li>
+                                    <li>Enolization of acid halide</li>
+                                    <li>Halogenation at alpha position</li>
+                                    <li>Hydrolysis gives alpha-halo acid</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="detail-section">
+                            <div class="detail-title">⚠️ Important Points</div>
+                            <div class="detail-content">
+                                <ul>
+                                    <li>Alpha-halogenation of carboxylic acids using X₂/P</li>
+                                    <li>Works only with acids having α-hydrogen</li>
+                                    <li>Red phosphorus converts to PBr₃/PCl₃ in situ</li>
+                                    <li>Specific for alpha position only</li>
+                                    <li>Used for amino acid synthesis via α-bromo acids</li>
+                                    <li>Cannot halogenate beta or gamma positions</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="exam-importance">
+                        <span class="exam-icon">🎯</span>
+                        <span><strong>Exam Importance:</strong> High (JEE, NEET)</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Chapter 2: Alcohols, Phenols and Ethers -->
+        <section class="chapter-section" id="alcohols" style="display: none;">
+            <h2 class="chapter-title">
+                <span class="chapter-icon">🍷</span>
+                Alcohols, Phenols and Ethers
+            </h2>
+            
+            <div class="reactions-container">
+                <!-- Williamson Ether Synthesis -->
+                <div class="reaction-card">
+                    <div class="reaction-header">
+                        <h3 class="reaction-name">Williamson Ether Synthesis</h3>
+                        <span class="reaction-number">#10</span>
+                    </div>
+                    
+                    <div class="reaction-type type-substitution">SN2 Reaction</div>
+                    
+                    <div class="reaction-equation">
+                        R-X + R'-O⁻Na⁺ <span class="reaction-arrow"></span> R-O-R' + NaX
+                    </div>
+                    
+                    <div class="conditions-grid">
+                        <div class="condition-item">
+                            <div class="condition-label">Reagent</div>
+                            <div class="condition-value">Sodium alkoxide/phenoxide + alkyl halide</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Conditions</div>
+                            <div class="condition-value">Dry conditions</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Temperature</div>
+                            <div class="condition-value">Reflux</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Mechanism</div>
+                            <div class="condition-value">SN2</div>
+                        </div>
+                    </div>
+                    
+                    <div class="reaction-details">
+                        <div class="detail-section">
+                            <div class="detail-title">📝 Mechanism</div>
+                            <div class="detail-content">
+                                <ul>
+                                    <li>Alkoxide ion acts as nucleophile</li>
+                                    <li>SN2 attack on alkyl halide</li>
+                                    <li>Backside attack with inversion</li>
+                                    <li>Simultaneous leaving of halide ion</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="detail-section">
+                            <div class="detail-title">⚠️ Important Points</div>
+                            <div class="detail-content">
+                                <ul>
+                                    <li>SN2 reaction of alkyl halide with sodium alkoxide/phenoxide</li>
+                                    <li>Use primary alkyl halides for best results</li>
+                                    <li>Tertiary alkyl halides give elimination products</li>
+                                    <li>Phenoxides react with alkyl halides to form ethers</li>
+                                    <li><strong>Exception:</strong> Aryl halides don't react</li>
+                                    <li>Best method for preparing unsymmetrical ethers</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="exam-importance">
+                        <span class="exam-icon">🎯</span>
+                        <span><strong>Exam Importance:</strong> Very High (All exams)</span>
+                    </div>
+                </div>
+
+                <!-- Reimer-Tiemann Reaction -->
+                <div class="reaction-card">
+                    <div class="reaction-header">
+                        <h3 class="reaction-name">Reimer-Tiemann Reaction</h3>
+                        <span class="reaction-number">#11</span>
+                    </div>
+                    
+                    <div class="reaction-type type-substitution">Electrophilic Substitution</div>
+                    
+                    <div class="reaction-equation">
+                        Phenol + CHCl₃ + NaOH <span class="reaction-arrow"></span> Salicylaldehyde
+                    </div>
+                    
+                    <div class="conditions-grid">
+                        <div class="condition-item">
+                            <div class="condition-label">Reagent</div>
+                            <div class="condition-value">CHCl₃ + NaOH</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Conditions</div>
+                            <div class="condition-value">Aqueous, 60-70°C</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Product</div>
+                            <div class="condition-value">o-hydroxy benzaldehyde</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Intermediate</div>
+                            <div class="condition-value">Dichlorocarbene (:CCl₂)</div>
+                        </div>
+                    </div>
+                    
+                    <div class="reaction-details">
+                        <div class="detail-section">
+                            <div class="detail-title">📝 Mechanism</div>
+                            <div class="detail-content">
+                                <ul>
+                                    <li>NaOH with CHCl₃ forms :CCl₂</li>
+                                    <li>Electrophilic attack on phenoxide</li>
+                                    <li>Forms dichloromethyl intermediate</li>
+                                    <li>Hydrolysis gives aldehyde</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="detail-section">
+                            <div class="detail-title">⚠️ Important Points</div>
+                            <div class="detail-content">
+                                <ul>
+                                    <li>Phenol with CHCl₃/NaOH gives salicylaldehyde</li>
+                                    <li>Ortho-substitution occurs predominantly</li>
+                                    <li>Small amount of para-isomer also forms</li>
+                                    <li>Only works with phenols, not with alcohols</li>
+                                    <li><strong>Exception:</strong> Electron-withdrawing groups decrease reactivity</li>
+                                    <li>Commercial method for salicylaldehyde production</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="exam-importance">
+                        <span class="exam-icon">🎯</span>
+                        <span><strong>Exam Importance:</strong> High (JEE, NEET)</span>
+                    </div>
+                </div>
+
+                <!-- Kolbe-Schmitt Reaction -->
+                <div class="reaction-card">
+                    <div class="reaction-header">
+                        <h3 class="reaction-name">Kolbe-Schmitt Reaction</h3>
+                        <span class="reaction-number">#12</span>
+                    </div>
+                    
+                    <div class="reaction-type type-substitution">Electrophilic Substitution</div>
+                    
+                    <div class="reaction-equation">
+                        Phenoxide + CO₂ <span class="reaction-arrow"></span> Salicylic acid
+                    </div>
+                    
+                    <div class="conditions-grid">
+                        <div class="condition-item">
+                            <div class="condition-label">Reagent</div>
+                            <div class="condition-value">CO₂ gas</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Conditions</div>
+                            <div class="condition-value">125°C, 5-7 atm pressure</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Temperature</div>
+                            <div class="condition-value">125°C</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Pressure</div>
+                            <div class="condition-value">5-7 atm</div>
+                        </div>
+                    </div>
+                    
+                    <div class="reaction-details">
+                        <div class="detail-section">
+                            <div class="detail-title">📝 Mechanism</div>
+                            <div class="detail-content">
+                                <ul>
+                                    <li>Phenoxide ion attacks CO₂</li>
+                                    <li>Forms carboxylate intermediate</li>
+                                    <li>Rearrangement gives salicylate</li>
+                                    <li>Acidification gives salicylic acid</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="detail-section">
+                            <div class="detail-title">⚠️ Important Points</div>
+                            <div class="detail-content">
+                                <ul>
+                                    <li>Phenoxide with CO₂ under pressure gives salicylic acid</li>
+                                    <li>Industrial method for aspirin precursor</li>
+                                    <li>Requires high pressure (5-7 atm)</li>
+                                    <li>Ortho-substitution occurs exclusively</li>
+                                    <li>Sodium phenoxide gives sodium salicylate</li>
+                                    <li>Acid workup gives free salicylic acid</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="exam-importance">
+                        <span class="exam-icon">🎯</span>
+                        <span><strong>Exam Importance:</strong> High (CBSE, JEE)</span>
+                    </div>
+                </div>
+
+                <!-- Liebermann's Nitroso Reaction -->
+                <div class="reaction-card">
+                    <div class="reaction-header">
+                        <h3 class="reaction-name">Liebermann's Nitroso Reaction</h3>
+                        <span class="reaction-number">#13</span>
+                    </div>
+                    
+                    <div class="reaction-type type-substitution">Test Reaction</div>
+                    
+                    <div class="reaction-equation">
+                        Phenol + HNO₂ + H₂SO₄ <span class="reaction-arrow"></span> Color changes
+                    </div>
+                    
+                    <div class="conditions-grid">
+                        <div class="condition-item">
+                            <div class="condition-label">Reagent</div>
+                            <div class="condition-value">NaNO₂ + H₂SO₄ (HNO₂ in situ)</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Observations</div>
+                            <div class="condition-value">Green → Blue → Red → Yellow</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Test for</div>
+                            <div class="condition-value">Phenols</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Specificity</div>
+                            <div class="condition-value">Only phenols give this test</div>
+                        </div>
+                    </div>
+                    
+                    <div class="reaction-details">
+                        <div class="detail-section">
+                            <div class="detail-title">📝 Mechanism</div>
+                            <div class="detail-content">
+                                <ul>
+                                    <li>Forms nitroso phenol intermediate</li>
+                                    <li>Tautomerization occurs</li>
+                                    <li>Forms colored compounds</li>
+                                    <li>Characteristic color changes</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="detail-section">
+                            <div class="detail-title">⚠️ Important Points</div>
+                            <div class="detail-content">
+                                <ul>
+                                    <li>Test for phenols using HNO₂ and H₂SO₄ (color change)</li>
+                                    <li>Characteristic color sequence: Green → Blue → Red → Yellow</li>
+                                    <li>Only phenols give this test (alcohols don't)</li>
+                                    <li>Very sensitive test</li>
+                                    <li>Used to distinguish phenols from alcohols</li>
+                                    <li>Qualitative test only</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="exam-importance">
+                        <span class="exam-icon">🎯</span>
+                        <span><strong>Exam Importance:</strong> Medium (CBSE)</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Chapter 3: Aldehydes, Ketones and Carboxylic Acids -->
+        <section class="chapter-section" id="aldehydes" style="display: none;">
+            <h2 class="chapter-title">
+                <span class="chapter-icon">⚗️</span>
+                Aldehydes, Ketones and Carboxylic Acids
+            </h2>
+            
+            <div class="reactions-container">
+                <!-- Aldol Condensation -->
+                <div class="reaction-card">
+                    <div class="reaction-header">
+                        <h3 class="reaction-name">Aldol Condensation</h3>
+                        <span class="reaction-number">#14</span>
+                    </div>
+                    
+                    <div class="reaction-type type-addition">Nucleophilic Addition</div>
+                    
+                    <div class="reaction-equation">
+                        2R-CH₂-CHO <span class="reaction-arrow"></span> R-CH₂-CH(OH)-CH(R)-CHO
+                    </div>
+                    
+                    <div class="conditions-grid">
+                        <div class="condition-item">
+                            <div class="condition-label">Reagent</div>
+                            <div class="condition-value">Dilute NaOH or KOH</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Conditions</div>
+                            <div class="condition-value">Cold, dilute alkali</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Temperature</div>
+                            <div class="condition-value">Room temperature</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Product</div>
+                            <div class="condition-value">β-hydroxy aldehyde/ketone</div>
+                        </div>
+                    </div>
+                    
+                    <div class="reaction-details">
+                        <div class="detail-section">
+                            <div class="detail-title">📝 Mechanism</div>
+                            <div class="detail-content">
+                                <ul>
+                                    <li>Base abstracts α-hydrogen forming enolate</li>
+                                    <li>Enolate attacks carbonyl of second molecule</li>
+                                    <li>Forms alkoxide intermediate</li>
+                                    <li>Protonation gives β-hydroxy carbonyl</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="detail-section">
+                            <div class="detail-title">⚠️ Important Points</div>
+                            <div class="detail-content">
+                                <ul>
+                                    <li>Self-addition of aldehydes/ketones with alpha-H using base</li>
+                                    <li>Requires α-hydrogen atoms</li>
+                                    <li>Dilute base gives aldol, concentrated base gives α,β-unsaturated carbonyl</li>
+                                    <li>Reversible reaction</li>
+                                    <li><strong>Exception:</strong> Formaldehyde doesn't undergo (no α-H)</li>
+                                    <li>Aromatic aldehydes don't self-condense (no α-H)</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="exam-importance">
+                        <span class="exam-icon">🎯</span>
+                        <span><strong>Exam Importance:</strong> Very High (All exams)</span>
+                    </div>
+                </div>
+
+                <!-- Cross Aldol Condensation -->
+                <div class="reaction-card">
+                    <div class="reaction-header">
+                        <h3 class="reaction-name">Cross Aldol Condensation</h3>
+                        <span class="reaction-number">#15</span>
+                    </div>
+                    
+                    <div class="reaction-type type-addition">Mixed Condensation</div>
+                    
+                    <div class="reaction-equation">
+                        R-CHO + R'-CHO <span class="reaction-arrow"></span> Mixed aldol products
+                    </div>
+                    
+                    <div class="conditions-grid">
+                        <div class="condition-item">
+                            <div class="condition-label">Condition</div>
+                            <div class="condition-value">One carbonyl without α-H</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Reagent</div>
+                            <div class="condition-value">Base (NaOH/KOH)</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Product Control</div>
+                            <div class="condition-value">Use carbonyl without α-H as electrophile</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Example</div>
+                            <div class="condition-value">Benzaldehyde + acetaldehyde</div>
+                        </div>
+                    </div>
+                    
+                    <div class="reaction-details">
+                        <div class="detail-section">
+                            <div class="detail-title">📝 Mechanism</div>
+                            <div class="detail-content">
+                                <ul>
+                                    <li>Only one component forms enolate</li>
+                                    <li>Enolate attacks carbonyl without α-H</li>
+                                    <li>Gives single product if one component has no α-H</li>
+                                    <li>If both have α-H, gives mixture of 4 products</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="detail-section">
+                            <div class="detail-title">⚠️ Important Points</div>
+                            <div class="detail-content">
+                                <ul>
+                                    <li>Between two different carbonyls, one without alpha-H</li>
+                                    <li>For controlled reaction, use carbonyl without α-H as electrophile</li>
+                                    <li>If both have α-H, get mixture of self and cross products</li>
+                                    <li>Benzaldehyde + aldehyde with α-H gives single product</li>
+                                    <li>Important for synthesis of α,β-unsaturated carbonyls</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="exam-importance">
+                        <span class="exam-icon">🎯</span>
+                        <span><strong>Exam Importance:</strong> High (JEE, NEET)</span>
+                    </div>
+                </div>
+
+                <!-- Cannizzaro Reaction -->
+                <div class="reaction-card">
+                    <div class="reaction-header">
+                        <h3 class="reaction-name">Cannizzaro Reaction</h3>
+                        <span class="reaction-number">#16</span>
+                    </div>
+                    
+                    <div class="reaction-type type-rearrangement">Disproportionation</div>
+                    
+                    <div class="reaction-equation">
+                        2R-CHO (no α-H) <span class="reaction-arrow"></span> R-COOH + R-CH₂OH
+                    </div>
+                    
+                    <div class="conditions-grid">
+                        <div class="condition-item">
+                            <div class="condition-label">Reagent</div>
+                            <div class="condition-value">Conc. NaOH (50%)</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Conditions</div>
+                            <div class="condition-value">Concentrated alkali</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Temperature</div>
+                            <div class="condition-value">Room temperature</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Specific for</div>
+                            <div class="condition-value">Aldehydes without α-H</div>
+                        </div>
+                    </div>
+                    
+                    <div class="reaction-details">
+                        <div class="detail-section">
+                            <div class="detail-title">📝 Mechanism</div>
+                            <div class="detail-content">
+                                <ul>
+                                    <li>OH⁻ attacks carbonyl forming tetrahedral intermediate</li>
+                                    <li>Hydride transfer to second aldehyde molecule</li>
+                                    <li>Forms carboxylate and alkoxide ions</li>
+                                    <li>Acid workup gives carboxylic acid and alcohol</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="detail-section">
+                            <div class="detail-title">⚠️ Important Points</div>
+                            <div class="detail-content">
+                                <ul>
+                                    <li>Disproportionation of aldehydes without alpha-H using strong base</li>
+                                    <li>One molecule oxidized to acid, one reduced to alcohol</li>
+                                    <li>Needs concentrated base (50% NaOH)</li>
+                                    <li>Formaldehyde gives formic acid and methanol</li>
+                                    <li><strong>Exception:</strong> Aldehydes with α-H undergo aldol instead</li>
+                                    <li>Crossed Cannizzaro possible with formaldehyde</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="exam-importance">
+                        <span class="exam-icon">🎯</span>
+                        <span><strong>Exam Importance:</strong> High (JEE, NEET, CBSE)</span>
+                    </div>
+                </div>
+
+                <!-- Clemmensen Reduction -->
+                <div class="reaction-card">
+                    <div class="reaction-header">
+                        <h3 class="reaction-name">Clemmensen Reduction</h3>
+                        <span class="reaction-number">#17</span>
+                    </div>
+                    
+                    <div class="reaction-type type-substitution">Reduction</div>
+                    
+                    <div class="reaction-equation">
+                        C=O <span class="reaction-arrow"></span> CH₂<br>
+                        [Zn(Hg) + HCl]
+                    </div>
+                    
+                    <div class="conditions-grid">
+                        <div class="condition-item">
+                            <div class="condition-label">Reagent</div>
+                            <div class="condition-value">Zinc amalgam [Zn(Hg)]</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Conditions</div>
+                            <div class="condition-value">Conc. HCl, heating</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Temperature</div>
+                            <div class="condition-value">Reflux</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Product</div>
+                            <div class="condition-value">Alkane</div>
+                        </div>
+                    </div>
+                    
+                    <div class="reaction-details">
+                        <div class="detail-section">
+                            <div class="detail-title">📝 Mechanism</div>
+                            <div class="detail-content">
+                                <ul>
+                                    <li>Forms zinc carbenoid intermediate</li>
+                                    <li>Insertion into C=O bond</li>
+                                    <li>Protonation gives methylene group</li>
+                                    <li>Acidic conditions</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="detail-section">
+                            <div class="detail-title">⚠️ Important Points</div>
+                            <div class="detail-content">
+                                <ul>
+                                    <li>Converts C=O to CH₂ using Zn(Hg)/HCl</li>
+                                    <li>Acidic reduction method</li>
+                                    <li>Cannot be used for acid sensitive compounds</li>
+                                    <li>Complementary to Wolff-Kishner (basic conditions)</li>
+                                    <li>Used for ketones and aldehydes</li>
+                                    <li>Does not reduce C=C double bonds</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="exam-importance">
+                        <span class="exam-icon">🎯</span>
+                        <span><strong>Exam Importance:</strong> High (JEE, NEET)</span>
+                    </div>
+                </div>
+
+                <!-- Wolff-Kishner Reduction -->
+                <div class="reaction-card">
+                    <div class="reaction-header">
+                        <h3 class="reaction-name">Wolff-Kishner Reduction</h3>
+                        <span class="reaction-number">#18</span>
+                    </div>
+                    
+                    <div class="reaction-type type-substitution">Reduction</div>
+                    
+                    <div class="reaction-equation">
+                        C=O <span class="reaction-arrow"></span> CH₂<br>
+                        [NH₂NH₂ + KOH, heat]
+                    </div>
+                    
+                    <div class="conditions-grid">
+                        <div class="condition-item">
+                            <div class="condition-label">Reagent</div>
+                            <div class="condition-value">Hydrazine (NH₂NH₂)</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Conditions</div>
+                            <div class="condition-value">KOH, high temperature</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Temperature</div>
+                            <div class="condition-value">200°C or ethylene glycol reflux</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Product</div>
+                            <div class="condition-value">Alkane</div>
+                        </div>
+                    </div>
+                    
+                    <div class="reaction-details">
+                        <div class="detail-section">
+                            <div class="detail-title">📝 Mechanism</div>
+                            <div class="detail-content">
+                                <ul>
+                                    <li>Forms hydrazone with carbonyl</li>
+                                    <li>Base catalyzed decomposition</li>
+                                    <li>Elimination of N₂ gas</li>
+                                    <li>Forms carbanion which gets protonated</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="detail-section">
+                            <div class="detail-title">⚠️ Important Points</div>
+                            <div class="detail-content">
+                                <ul>
+                                    <li>Converts C=O to CH₂ using hydrazine/KOH, heat</li>
+                                    <li>Basic reduction method</li>
+                                    <li>Used for acid sensitive compounds</li>
+                                    <li>Complementary to Clemmensen (acidic conditions)</li>
+                                    <li>Huang-Minlon modification uses high boiling solvent</li>
+                                    <li>Driven by evolution of N₂ gas</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="exam-importance">
+                        <span class="exam-icon">🎯</span>
+                        <span><strong>Exam Importance:</strong> High (JEE Advanced)</span>
+                    </div>
+                </div>
+
+                <!-- Rosenmund Reduction -->
+                <div class="reaction-card">
+                    <div class="reaction-header">
+                        <h3 class="reaction-name">Rosenmund Reduction</h3>
+                        <span class="reaction-number">#19</span>
+                    </div>
+                    
+                    <div class="reaction-type type-substitution">Selective Reduction</div>
+                    
+                    <div class="reaction-equation">
+                        R-COCl + H₂ <span class="reaction-arrow"></span> R-CHO + HCl<br>
+                        [Pd/BaSO₄]
+                    </div>
+                    
+                    <div class="conditions-grid">
+                        <div class="condition-item">
+                            <div class="condition-label">Catalyst</div>
+                            <div class="condition-value">Pd/BaSO₄ (poisoned catalyst)</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Conditions</div>
+                            <div class="condition-value">H₂ gas, solvent (xylene)</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Temperature</div>
+                            <div class="condition-value">Room temperature</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Selectivity</div>
+                            <div class="condition-value">Stops at aldehyde</div>
+                        </div>
+                    </div>
+                    
+                    <div class="reaction-details">
+                        <div class="detail-section">
+                            <div class="detail-title">📝 Mechanism</div>
+                            <div class="detail-content">
+                                <ul>
+                                    <li>Catalytic hydrogenation of acid chloride</li>
+                                    <li>Pd/BaSO₄ is partially poisoned catalyst</li>
+                                    <li>Reduces acid chloride to aldehyde only</li>
+                                    <li>Prevents further reduction to alcohol</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="detail-section">
+                            <div class="detail-title">⚠️ Important Points</div>
+                            <div class="condition-value">Acid chloride to aldehyde using H₂/Pd/BaSO₄</div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Stephen Reaction -->
+                <div class="reaction-card">
+                    <div class="reaction-header">
+                        <h3 class="reaction-name">Stephen Reaction</h3>
+                        <span class="reaction-number">#20</span>
+                    </div>
+                    
+                    <div class="reaction-type type-substitution">Reduction</div>
+                    
+                    <div class="reaction-equation">
+                        R-CN <span class="reaction-arrow"></span> R-CHO<br>
+                        [SnCl₂ + HCl → Hydrolysis]
+                    </div>
+                    
+                    <div class="conditions-grid">
+                        <div class="condition-item">
+                            <div class="condition-label">Reagent</div>
+                            <div class="condition-value">Stannous chloride (SnCl₂) + HCl</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Conditions</div>
+                            <div class="condition-value">Ether solvent, then hydrolysis</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Intermediate</div>
+                            <div class="condition-value">Imine hydrochloride</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Product</div>
+                            <div class="condition-value">Aldehyde</div>
+                        </div>
+                    </div>
+                    
+                    <div class="reaction-details">
+                        <div class="detail-section">
+                            <div class="detail-title">📝 Mechanism</div>
+                            <div class="detail-content">
+                                <ul>
+                                    <li>Nitrile forms complex with SnCl₂</li>
+                                    <li>Reduction to imine salt</li>
+                                    <li>Hydrolysis gives aldehyde</li>
+                                    <li>Stops at aldehyde stage</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="detail-section">
+                            <div class="detail-title">⚠️ Important Points</div>
+                            <div class="detail-content">
+                                <ul>
+                                    <li>Nitriles to aldehydes using SnCl₂/HCl, then hydrolysis</li>
+                                    <li>Selective reduction stops at aldehyde</li>
+                                    <li>Alternative to Rosenmund reduction</li>
+                                    <li>Works for both aliphatic and aromatic nitriles</li>
+                                    <li>Imine intermediate is hydrolyzed</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="exam-importance">
+                        <span class="exam-icon">🎯</span>
+                        <span><strong>Exam Importance:</strong> Medium (JEE)</span>
+                    </div>
+                </div>
+
+                <!-- Etard Reaction -->
+                <div class="reaction-card">
+                    <div class="reaction-header">
+                        <h3 class="reaction-name">Etard Reaction</h3>
+                        <span class="reaction-number">#21</span>
+                    </div>
+                    
+                    <div class="reaction-type type-substitution">Oxidation</div>
+                    
+                    <div class="reaction-equation">
+                        Toluene <span class="reaction-arrow"></span> Benzaldehyde<br>
+                        [CrO₂Cl₂]
+                    </div>
+                    
+                    <div class="conditions-grid">
+                        <div class="condition-item">
+                            <div class="condition-label">Reagent</div>
+                            <div class="condition-value">Chromyl chloride (CrO₂Cl₂)</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Conditions</div>
+                            <div class="condition-value">CS₂ or CCl₄ solvent</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Intermediate</div>
+                            <div class="condition-value">Chromium complex</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Hydrolysis</div>
+                            <div class="condition-value">Gives benzaldehyde</div>
+                        </div>
+                    </div>
+                    
+                    <div class="reaction-details">
+                        <div class="detail-section">
+                            <div class="detail-title">📝 Mechanism</div>
+                            <div class="detail-content">
+                                <ul>
+                                    <li>Forms benzylidene diacetate complex</li>
+                                    <li>Chromium complex intermediate</li>
+                                    <li>Hydrolysis gives benzaldehyde</li>
+                                    <li>Selective oxidation of methyl group</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="detail-section">
+                            <div class="detail-title">⚠️ Important Points</div>
+                            <div class="detail-content">
+                                <ul>
+                                    <li>Toluene to benzaldehyde using chromyl chloride</li>
+                                    <li>Selective oxidation of methyl to aldehyde</li>
+                                    <li>Stops at aldehyde (doesn't oxidize to acid)</li>
+                                    <li>Works only for methyl arenes</li>
+                                    <li>Chromyl chloride is CrO₂Cl₂ (orange-red liquid)</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="exam-importance">
+                        <span class="exam-icon">🎯</span>
+                        <span><strong>Exam Importance:</strong> High (CBSE, JEE)</span>
+                    </div>
+                </div>
+
+                <!-- Gattermann-Koch Reaction -->
+                <div class="reaction-card">
+                    <div class="reaction-header">
+                        <h3 class="reaction-name">Gattermann-Koch Reaction</h3>
+                        <span class="reaction-number">#22</span>
+                    </div>
+                    
+                    <div class="reaction-type type-substitution">Formylation</div>
+                    
+                    <div class="reaction-equation">
+                        Benzene <span class="reaction-arrow"></span> Benzaldehyde<br>
+                        [CO + HCl + AlCl₃/CuCl]
+                    </div>
+                    
+                    <div class="conditions-grid">
+                        <div class="condition-item">
+                            <div class="condition-label">Reagent</div>
+                            <div class="condition-value">CO + HCl gas mixture</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Catalyst</div>
+                            <div class="condition-value">AlCl₃ + CuCl</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Conditions</div>
+                            <div class="condition-value">High pressure</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Intermediate</div>
+                            <div class="condition-value">Formyl chloride (HCOCl)</div>
+                        </div>
+                    </div>
+                    
+                    <div class="reaction-details">
+                        <div class="detail-section">
+                            <div class="detail-title">📝 Mechanism</div>
+                            <div class="detail-content">
+                                <ul>
+                                    <li>CO + HCl forms formyl chloride (HCOCl)</li>
+                                    <li>AlCl₃ activates HCOCl</li>
+                                    <li>Electrophilic substitution on benzene</li>
+                                    <li>Forms benzaldehyde</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="detail-section">
+                            <div class="detail-title">⚠️ Important Points</div>
+                            <div class="detail-content">
+                                <ul>
+                                    <li>Benzene to benzaldehyde using CO/HCl/AlCl₃/CuCl</li>
+                                    <li>Industrial method for benzaldehyde</li>
+                                    <li>Requires high pressure equipment</li>
+                                    <li>CuCl acts as co-catalyst</li>
+                                    <li>Alternative to Friedel-Crafts acylation</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="exam-importance">
+                        <span class="exam-icon">🎯</span>
+                        <span><strong>Exam Importance:</strong> Medium (JEE)</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Chapter 4: Amines -->
+        <section class="chapter-section" id="amines" style="display: none;">
+            <h2 class="chapter-title">
+                <span class="chapter-icon">🧬</span>
+                Amines
+            </h2>
+            
+            <div class="reactions-container">
+                <!-- Hoffmann Bromamide Degradation -->
+                <div class="reaction-card">
+                    <div class="reaction-header">
+                        <h3 class="reaction-name">Hoffmann Bromamide Degradation</h3>
+                        <span class="reaction-number">#23</span>
+                    </div>
+                    
+                    <div class="reaction-type type-rearrangement">Degradation</div>
+                    
+                    <div class="reaction-equation">
+                        R-CONH₂ + Br₂ + 4NaOH <span class="reaction-arrow"></span> R-NH₂ + 2NaBr + Na₂CO₃ + 2H₂O
+                    </div>
+                    
+                    <div class="conditions-grid">
+                        <div class="condition-item">
+                            <div class="condition-label">Reagent</div>
+                            <div class="condition-value">Br₂ + NaOH</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Conditions</div>
+                            <div class="condition-value">Aqueous alkaline</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Product</div>
+                            <div class="condition-value">Primary amine</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Carbon Loss</div>
+                            <div class="condition-value">One carbon less</div>
+                        </div>
+                    </div>
+                    
+                    <div class="reaction-details">
+                        <div class="detail-section">
+                            <div class="detail-title">📝 Mechanism</div>
+                            <div class="detail-content">
+                                <ul>
+                                    <li>Base abstracts N-H proton forming anion</li>
+                                    <li>Bromination at nitrogen</li>
+                                    <li>Rearrangement with R migration to nitrogen</li>
+                                    <li>Loss of bromide forms isocyanate</li>
+                                    <li>Hydrolysis gives amine</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="detail-section">
+                            <div class="detail-title">⚠️ Important Points</div>
+                            <div class="detail-content">
+                                <ul>
+                                    <li>Amide to primary amine (one C less) using Br₂/NaOH</li>
+                                    <li>Only for primary amides (RCONH₂)</li>
+                                    <li>Gives amine with one less carbon atom</li>
+                                    <li><strong>Exception:</strong> Aromatic amides give anilines</li>
+                                    <li>Used for descending series (lose one carbon)</li>
+                                    <li>Hoffmann rearrangement</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="exam-importance">
+                        <span class="exam-icon">🎯</span>
+                        <span><strong>Exam Importance:</strong> Very High (JEE, NEET)</span>
+                    </div>
+                </div>
+
+                <!-- Gabriel Phthalimide Synthesis -->
+                <div class="reaction-card">
+                    <div class="reaction-header">
+                        <h3 class="reaction-name">Gabriel Phthalimide Synthesis</h3>
+                        <span class="reaction-number">#24</span>
+                    </div>
+                    
+                    <div class="reaction-type type-substitution">Synthesis</div>
+                    
+                    <div class="reaction-equation">
+                        Phthalimide + KOH + R-X <span class="reaction-arrow"></span> Primary amine + Phthalic acid
+                    </div>
+                    
+                    <div class="conditions-grid">
+                        <div class="condition-item">
+                            <div class="condition-label">Reagent</div>
+                            <div class="condition-value">Phthalimide + KOH + alkyl halide</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Conditions</div>
+                            <div class="condition-value">Ethanolic solution, reflux</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Product</div>
+                            <div class="condition-value">Pure primary amine</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Advantage</div>
+                            <div class="condition-value">No contamination with 2°/3° amines</div>
+                        </div>
+                    </div>
+                    
+                    <div class="reaction-details">
+                        <div class="detail-section">
+                            <div class="detail-title">📝 Mechanism</div>
+                            <div class="detail-content">
+                                <ul>
+                                    <li>KOH deprotonates phthalimide</li>
+                                    <li>Nucleophilic attack on alkyl halide</li>
+                                    <li>Forms N-alkylphthalimide</li>
+                                    <li>Acid or base hydrolysis releases amine</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="detail-section">
+                            <div class="detail-title">⚠️ Important Points</div>
+                            <div class="detail-content">
+                                <ul>
+                                    <li>Primary amines from phthalimide + KOH + alkyl halide</li>
+                                    <li>Gives pure primary amines only</li>
+                                    <li>No contamination with secondary/tertiary amines</li>
+                                    <li>Use primary alkyl halides for best results</li>
+                                    <li><strong>Exception:</strong> Aryl halides don't react</li>
+                                    <li>Hydrolysis with HCl or NaOH</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="exam-importance">
+                        <span class="exam-icon">🎯</span>
+                        <span><strong>Exam Importance:</strong> High (CBSE, JEE Main)</span>
+                    </div>
+                </div>
+
+                <!-- Carbylamine Reaction -->
+                <div class="reaction-card">
+                    <div class="reaction-header">
+                        <h3 class="reaction-name">Carbylamine Reaction (Hofmann)</h3>
+                        <span class="reaction-number">#25</span>
+                    </div>
+                    
+                    <div class="reaction-type type-substitution">Test Reaction</div>
+                    
+                    <div class="reaction-equation">
+                        R-NH₂ + CHCl₃ + 3KOH <span class="reaction-arrow"></span> R-NC + 3KCl + 3H₂O
+                    </div>
+                    
+                    <div class="conditions-grid">
+                        <div class="condition-item">
+                            <div class="condition-label">Reagent</div>
+                            <div class="condition-value">CHCl₃ + alc. KOH</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Test for</div>
+                            <div class="condition-value">Primary amines only</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Observation</div>
+                            <div class="condition-value">Foul smell (isocyanide)</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Specificity</div>
+                            <div class="condition-value">2° & 3° amines don't react</div>
+                        </div>
+                    </div>
+                    
+                    <div class="reaction-details">
+                        <div class="detail-section">
+                            <div class="detail-title">📝 Mechanism</div>
+                            <div class="detail-content">
+                                <ul>
+                                    <li>Forms dichlorocarbene (:CCl₂)</li>
+                                    <li>Reacts with primary amine</li>
+                                    <li>Forms isocyanide (very foul smell)</li>
+                                    <li>Distinctive odor test</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="detail-section">
+                            <div class="detail-title">⚠️ Important Points</div>
+                            <div class="detail-content">
+                                <ul>
+                                    <li>Primary amines + CHCl₃/KOH give isocyanide (foul smell)</li>
+                                    <li>Only primary amines give positive test</li>
+                                    <li>Secondary and tertiary amines don't react</li>
+                                    <li>Very sensitive test (even trace amounts detected)</li>
+                                    <li>Isocyanides have extremely foul odor</li>
+                                    <li>Good distinguishing test for 1°, 2°, 3° amines</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="exam-importance">
+                        <span class="exam-icon">🎯</span>
+                        <span><strong>Exam Importance:</strong> High (All exams)</span>
+                    </div>
+                </div>
+
+                <!-- Hinsberg's Test -->
+                <div class="reaction-card">
+                    <div class="reaction-header">
+                        <h3 class="reaction-name">Hinsberg's Test</h3>
+                        <span class="reaction-number">#26</span>
+                    </div>
+                    
+                    <div class="reaction-type type-substitution">Test Reaction</div>
+                    
+                    <div class="reaction-equation">
+                        R-NH₂/R₂NH/R₃N + C₆H₅SO₂Cl + KOH <span class="reaction-arrow"></span> Different products
+                    </div>
+                    
+                    <div class="conditions-grid">
+                        <div class="condition-item">
+                            <div class="condition-label">Reagent</div>
+                            <div class="condition-value">Benzenesulfonyl chloride (C₆H₅SO₂Cl)</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Base</div>
+                            <div class="condition-value">KOH (aqueous)</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Test for</div>
+                            <div class="condition-value">1°, 2°, 3° amines</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Observation</div>
+                            <div class="condition-value">Solubility differences</div>
+                        </div>
+                    </div>
+                    
+                    <div class="reaction-details">
+                        <div class="detail-section">
+                            <div class="detail-title">📝 Results</div>
+                            <div class="detail-content">
+                                <ul>
+                                    <li><strong>Primary amines:</strong> Form soluble sulfonamide with KOH</li>
+                                    <li><strong>Secondary amines:</strong> Form insoluble sulfonamide</li>
+                                    <li><strong>Tertiary amines:</strong> Don't react (no H on N)</li>
+                                    <li>Acidification of primary amine product gives precipitate</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="detail-section">
+                            <div class="detail-title">⚠️ Important Points</div>
+                            <div class="detail-content">
+                                <ul>
+                                    <li>Distinguishes 1°/2°/3° amines using benzenesulfonyl chloride</li>
+                                    <li>Primary amines give soluble product in KOH</li>
+                                    <li>Secondary amines give insoluble product</li>
+                                    <li>Tertiary amines don't react (no precipitate forms)</li>
+                                    <li>Most reliable test for amine classification</li>
+                                    <li>Also called Hinsberg's method</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="exam-importance">
+                        <span class="exam-icon">🎯</span>
+                        <span><strong>Exam Importance:</strong> Very High (All exams)</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Chapter 5: Biomolecules -->
+        <section class="chapter-section" id="biomolecules" style="display: none;">
+            <h2 class="chapter-title">
+                <span class="chapter-icon">🧫</span>
+                Biomolecules (Important Tests)
+            </h2>
+            
+            <div class="reactions-container">
+                <!-- Tollens' Test -->
+                <div class="reaction-card">
+                    <div class="reaction-header">
+                        <h3 class="reaction-name">Tollens' Test</h3>
+                        <span class="reaction-number">#27</span>
+                    </div>
+                    
+                    <div class="reaction-type type-substitution">Test Reaction</div>
+                    
+                    <div class="reaction-equation">
+                        R-CHO + 2[Ag(NH₃)₂]⁺ + 3OH⁻ <span class="reaction-arrow"></span> R-COO⁻ + 2Ag↓ + 4NH₃ + 2H₂O
+                    </div>
+                    
+                    <div class="conditions-grid">
+                        <div class="condition-item">
+                            <div class="condition-label">Reagent</div>
+                            <div class="condition-value">Tollens' reagent [Ag(NH₃)₂]⁺</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Conditions</div>
+                            <div class="condition-value">Alkaline, warm water bath</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Observation</div>
+                            <div class="condition-value">Silver mirror</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Specific for</div>
+                            <div class="condition-value">Aldehydes & reducing sugars</div>
+                        </div>
+                    </div>
+                    
+                    <div class="reaction-details">
+                        <div class="detail-section">
+                            <div class="detail-title">📝 Key Points</div>
+                            <div class="detail-content">
+                                <ul>
+                                    <li>Aldehydes reduce Ag⁺ to silver mirror</li>
+                                    <li>Specific test for aldehydes (not ketones)</li>
+                                    <li>Also gives positive with reducing sugars</li>
+                                    <li>Test tubes must be clean for mirror formation</li>
+                                    <li><strong>Exception:</strong> α-hydroxy ketones may give weak positive</li>
+                                    <li>Also called silver mirror test</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="exam-importance">
+                        <span class="exam-icon">🎯</span>
+                        <span><strong>Exam Importance:</strong> High (All exams)</span>
+                    </div>
+                </div>
+
+                <!-- Fehling's Test -->
+                <div class="reaction-card">
+                    <div class="reaction-header">
+                        <h3 class="reaction-name">Fehling's Test</h3>
+                        <span class="reaction-number">#28</span>
+                    </div>
+                    
+                    <div class="reaction-type type-substitution">Test Reaction</div>
+                    
+                    <div class="reaction-equation">
+                        R-CHO + 2Cu²⁺ + 5OH⁻ <span class="reaction-arrow"></span> R-COO⁻ + Cu₂O↓ + 3H₂O
+                    </div>
+                    
+                    <div class="conditions-grid">
+                        <div class="condition-item">
+                            <div class="condition-label">Reagent</div>
+                            <div class="condition-value">Fehling's solution (Cu²⁺ in tartrate)</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Conditions</div>
+                            <div class="condition-value">Alkaline, boiling water bath</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Observation</div>
+                            <div class="condition-value">Brick red precipitate</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Specific for</div>
+                            <div class="condition-value">Aliphatic aldehydes & reducing sugars</div>
+                        </div>
+                    </div>
+                    
+                    <div class="reaction-details">
+                        <div class="detail-section">
+                            <div class="detail-title">📝 Key Points</div>
+                            <div class="detail-content">
+                                <ul>
+                                    <li>Aldehydes reduce Cu²⁺ to red Cu₂O precipitate</li>
+                                    <li>Only aliphatic aldehydes give positive</li>
+                                    <li>Aromatic aldehydes don't react</li>
+                                    <li>Also positive with reducing sugars</li>
+                                    <li><strong>Exception:</strong> Formaldehyde gives black precipitate of Cu</li>
+                                    <li>Benedict's test is similar but uses citrate</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="exam-importance">
+                        <span class="exam-icon">🎯</span>
+                        <span><strong>Exam Importance:</strong> High (CBSE, NEET)</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Chapter 6: Aromatic Substitution -->
+        <section class="chapter-section" id="aromatic" style="display: none;">
+            <h2 class="chapter-title">
+                <span class="chapter-icon">🔗</span>
+                Aromatic Electrophilic Substitution
+            </h2>
+            
+            <div class="reactions-container">
+                <!-- Friedel-Crafts Alkylation -->
+                <div class="reaction-card">
+                    <div class="reaction-header">
+                        <h3 class="reaction-name">Friedel-Crafts Alkylation</h3>
+                        <span class="reaction-number">#29</span>
+                    </div>
+                    
+                    <div class="reaction-type type-substitution">Electrophilic Substitution</div>
+                    
+                    <div class="reaction-equation">
+                        Ar-H + R-Cl <span class="reaction-arrow"></span> Ar-R + HCl<br>
+                        [AlCl₃]
+                    </div>
+                    
+                    <div class="conditions-grid">
+                        <div class="condition-item">
+                            <div class="condition-label">Reagent</div>
+                            <div class="condition-value">Alkyl halide + AlCl₃</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Catalyst</div>
+                            <div class="condition-value">Anhydrous AlCl₃ (Lewis acid)</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Conditions</div>
+                            <div class="condition-value">Anhydrous, room temperature</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Limitations</div>
+                            <div class="condition-value">Rearrangement, polyalkylation</div>
+                        </div>
+                    </div>
+                    
+                    <div class="reaction-details">
+                        <div class="detail-section">
+                            <div class="detail-title">📝 Mechanism</div>
+                            <div class="detail-content">
+                                <ul>
+                                    <li>AlCl₃ generates carbocation from R-Cl</li>
+                                    <li>Electrophilic attack on aromatic ring</li>
+                                    <li>Forms arenium ion intermediate</li>
+                                    <li>Deprotonation gives alkyl arene</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="detail-section">
+                            <div class="detail-title">⚠️ Important Points</div>
+                            <div class="detail-content">
+                                <ul>
+                                    <li>Introduces alkyl on arenes using RCl + AlCl₃</li>
+                                    <li>Carbocation rearrangements occur</li>
+                                    <li>Polyalkylation is common</li>
+                                    <li>Doesn't work with deactivated rings (nitro, carbonyl)</li>
+                                    <li>Primary halides may rearrange</li>
+                                    <li>Use acylation-reduction for straight chain alkyls</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="exam-importance">
+                        <span class="exam-icon">🎯</span>
+                        <span><strong>Exam Importance:</strong> Very High (All exams)</span>
+                    </div>
+                </div>
+
+                <!-- Friedel-Crafts Acylation -->
+                <div class="reaction-card">
+                    <div class="reaction-header">
+                        <h3 class="reaction-name">Friedel-Crafts Acylation</h3>
+                        <span class="reaction-number">#30</span>
+                    </div>
+                    
+                    <div class="reaction-type type-substitution">Electrophilic Substitution</div>
+                    
+                    <div class="reaction-equation">
+                        Ar-H + R-COCl <span class="reaction-arrow"></span> Ar-COR + HCl<br>
+                        [AlCl₃]
+                    </div>
+                    
+                    <div class="conditions-grid">
+                        <div class="condition-item">
+                            <div class="condition-label">Reagent</div>
+                            <div class="condition-value">Acid chloride + AlCl₃</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Catalyst</div>
+                            <div class="condition-value">Anhydrous AlCl₃ (1.1 eq required)</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Conditions</div>
+                            <div class="condition-value">Anhydrous, room temperature</div>
+                        </div>
+                        <div class="condition-item">
+                            <div class="condition-label">Advantage</div>
+                            <div class="condition-value">No rearrangement, monoacylation</div>
+                        </div>
+                    </div>
+                    
+                    <div class="reaction-details">
+                        <div class="detail-section">
+                            <div class="detail-title">📝 Mechanism</div>
+                            <div class="detail-content">
+                                <ul>
+                                    <li>Forms acylium ion (R-C≡O⁺)</li>
+                                    <li>Electrophilic attack on aromatic ring</li>
+                                    <li>Arenium ion intermediate</li>
+                                    <li>Deprotonation gives ketone</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="detail-section">
+                            <div class="detail-title">⚠️ Important Points</div>
+                            <div class="detail-content">
+                                <ul>
+                                    <li>Introduces acyl on arenes using RCOCl + AlCl₃</li>
+                                    <li>No rearrangement (stable acylium ion)</li>
+                                    <li>Only monoacylation occurs (ketone deactivates ring)</li>
+                                    <li>Doesn't work with strongly deactivated rings</li>
+                                    <li>Product can be reduced to alkyl benzene (Clemmensen)</li>
+                                    <li>Better than alkylation for straight chain introduction</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="exam-importance">
+                        <span class="exam-icon">🎯</span>
+                        <span><strong>Exam Importance:</strong> Very High (All exams)</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <p style="font-size: 1.1rem; margin-bottom: 1rem;">Made by Jishan for India 🇮🇳</p>
+                
+                <div class="footer-links">
+                    <a href="index.html" class="footer-link">Home</a>
+                    <a href="name-reactions.html" class="footer-link">Name Reactions</a>
+                    <a href="chemical-reactions.html" class="footer-link">Chemical Reactions</a>
+                    <a href="formula-sheets.html" class="footer-link">Formula Sheets</a>
+                    <a href="flashcards.html" class="footer-link">Flashcards</a>
+                    <a href="reaction-games.html" class="footer-link">Reaction Games</a>
+                    <a href="chapterwise-theory.html" class="footer-link">Chapterwise Theory</a>
+                    <a href="sample-papers.html" class="footer-link">Sample Papers</a>
+                    <a href="privacy-policy.html" class="footer-link">Privacy Policy</a>
+                </div>
+                
+                <p style="margin: 1.5rem 0;">
+                    Contact Email: 
+                    <a href="mailto:m7536014@gmail.com" class="contact-email">m7536014@gmail.com</a>
+                </p>
+                
+                <div style="font-size: 0.8rem; opacity: 0.7;">
+                    <p>@2026© Sparky Chemistry. All rights reserved.</p>
+                    <p style="margin-top: 0.5rem;">Educational content for Class 12 Chemistry students - CBSE, JEE, NEET Preparation</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // DOM Elements
+        const chapterTabs = document.getElementById('chapterTabs');
+        const searchInput = document.getElementById('searchInput');
+        const chapterSections = document.querySelectorAll('.chapter-section');
+
+        // Initialize
+        document.addEventListener('DOMContentLoaded', () => {
+            setupEventListeners();
+        });
+
+        // Setup Event Listeners
+        function setupEventListeners() {
+            // Chapter tabs
+            chapterTabs.addEventListener('click', (e) => {
+                if (e.target.classList.contains('chapter-tab')) {
+                    // Update active tab
+                    document.querySelectorAll('.chapter-tab').forEach(tab => {
+                        tab.classList.remove('active');
+                    });
+                    e.target.classList.add('active');
+                    
+                    // Show selected chapter
+                    const chapter = e.target.dataset.chapter;
+                    chapterSections.forEach(section => {
+                        section.style.display = 'none';
+                    });
+                    
+                    const selectedSection = document.getElementById(chapter);
+                    if (selectedSection) {
+                        selectedSection.style.display = 'block';
+                        selectedSection.style.animation = 'fadeInUp 0.6s ease forwards';
+                        
+                        // Scroll to section
+                        window.scrollTo({
+                            top: selectedSection.offsetTop - 100,
+                            behavior: 'smooth'
+                        });
+                    }
+                }
+            });
+            
+            // Search input
+            searchInput.addEventListener('input', (e) => {
+                const searchTerm = e.target.value.toLowerCase().trim();
+                if (searchTerm.length > 2) {
+                    highlightSearchResults(searchTerm);
+                } else {
+                    clearHighlights();
+                }
+            });
+            
+            // Enter key to search
+            searchInput.addEventListener('keypress', (e) => {
+                if (e.key === 'Enter') {
+                    const searchTerm = e.target.value.toLowerCase().trim();
+                    if (searchTerm) {
+                        highlightSearchResults(searchTerm);
+                        
+                        // Scroll to first result
+                        const firstResult = document.querySelector('.reaction-card.highlighted');
+                        if (firstResult) {
+                            firstResult.scrollIntoView({
+                                behavior: 'smooth',
+                                block: 'center'
+                            });
+                        }
+                    }
+                }
+            });
+        }
+
+        // Highlight search results
+        function highlightSearchResults(searchTerm) {
+            clearHighlights();
+            
+            document.querySelectorAll('.reaction-card').forEach(card => {
+                const reactionName = card.querySelector('.reaction-name').textContent.toLowerCase();
+                const equation = card.querySelector('.reaction-equation').textContent.toLowerCase();
+                const details = card.textContent.toLowerCase();
+                
+                if (reactionName.includes(searchTerm) || 
+                    equation.includes(searchTerm) || 
+                    details.includes(searchTerm)) {
+                    card.classList.add('highlighted');
+                    card.style.borderColor = 'var(--accent-yellow)';
+                    card.style.boxShadow = '0 10px 40px rgba(255, 183, 3, 0.3)';
+                    
+                    // Show parent chapter
+                    const chapterSection = card.closest('.chapter-section');
+                    if (chapterSection) {
+                        chapterSection.style.display = 'block';
+                        
+                        // Activate corresponding tab
+                        const chapterId = chapterSection.id;
+                        document.querySelectorAll('.chapter-tab').forEach(tab => {
+                            tab.classList.remove('active');
+                            if (tab.dataset.chapter === chapterId) {
+                                tab.classList.add('active');
+                            }
+                        });
+                    }
+                }
+            });
+        }
+
+        // Clear highlights
+        function clearHighlights() {
+            document.querySelectorAll('.reaction-card').forEach(card => {
+                card.classList.remove('highlighted');
+                card.style.borderColor = '';
+                card.style.boxShadow = '';
+            });
+        }
+
+        // Print functionality
+        function printPage() {
+            window.print();
+        }
+
+        // Add print button listener if needed
+        document.addEventListener('keydown', (e) => {
+            if (e.ctrlKey && e.key === 'p') {
+                e.preventDefault();
+                printPage();
+            }
+        });
+    </script>
+</body>
+</html>
